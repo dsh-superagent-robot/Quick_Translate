@@ -16,3 +16,5 @@ Pods/
 **/Pods/
 Podfile.lock
 **/Podfile.lock
+/build/
+/DerivedData/
