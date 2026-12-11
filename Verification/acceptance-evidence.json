@@ -6,35 +6,47 @@
       "kind": "build",
       "requirement": "构建要求 / 固定架构 / 设备家族",
       "status": "passed",
-      "evidence": ["Verification/logs/build.log"]
+      "evidence": [
+        "Verification/logs/build.log"
+      ]
     },
     {
       "id": "uid-family",
       "kind": "build",
       "requirement": "仅 iPhone（UIDeviceFamily=[1]）",
       "status": "passed",
-      "evidence": ["Verification/app-extension-validation.json"]
+      "evidence": [
+        "Verification/app-extension-validation.json"
+      ]
     },
     {
       "id": "pods-mlkit",
       "kind": "build",
       "requirement": "指定 Google ML Kit Translate 8.0.0 依赖安装",
       "status": "passed",
-      "evidence": ["Verification/logs/pod-install.log", "Podfile", "Podfile.lock"]
+      "evidence": [
+        "Verification/logs/pod-install.log",
+        "Podfile",
+        "Podfile.lock"
+      ]
     },
     {
       "id": "speech-model-install",
       "kind": "output",
       "requirement": "sherpa-onnx 离线模型下载/校验/解压/安装",
       "status": "passed",
-      "evidence": ["Verification/speech-model-install.txt"]
+      "evidence": [
+        "Verification/speech-model-install.txt"
+      ]
     },
     {
       "id": "sherpa-engine",
       "kind": "output",
       "requirement": "sherpa-onnx 引擎与模型加载",
       "status": "passed",
-      "evidence": ["Verification/logs/sherpa-engine.txt"]
+      "evidence": [
+        "Verification/logs/sherpa-engine.txt"
+      ]
     },
     {
       "id": "mlkit-offline-download",
@@ -42,7 +54,9 @@
       "requirement": "ML Kit 语言包下载与断网翻译",
       "status": "unverified",
       "reason": "当前网络无法访问 ML Kit 选中的 gvt1-cn.com 模型 CDN，下载超时；已保留功能并显示中文失败提示。",
-      "evidence": ["Verification/logs/mlkit-download.log"]
+      "evidence": [
+        "Verification/logs/mlkit-download.log"
+      ]
     },
     {
       "id": "alternate-icons",
@@ -50,14 +64,19 @@
       "requirement": "19 套备选 App 图标与切换入口",
       "status": "unverified",
       "reason": "资源、Info.plist 与页面已配置；模拟器 setAlternateIconName 返回不支持，真机切换未验证。",
-      "evidence": ["Verification/logs/icon-switch.log", "Verification/screenshots/app-icons.png"]
+      "evidence": [
+        "Verification/logs/icon-switch.log",
+        "Verification/screenshots/app-icons.png"
+      ]
     },
     {
       "id": "app-extension",
       "kind": "build",
       "requirement": "App Extension 白名单与嵌入校验",
       "status": "passed",
-      "evidence": ["Verification/app-extension-validation.json"]
+      "evidence": [
+        "Verification/app-extension-validation.json"
+      ]
     },
     {
       "id": "route-home-translate-settings",
@@ -65,9 +84,13 @@
       "requirement": "首页/翻译/设置等真实入口",
       "entry": "首页入口与 qt-route 启动路径",
       "expectedTarget": "对应功能页",
-      "observedTarget": "对应功能页（截图与 OCR）",
-      "status": "passed",
-      "evidence": ["Verification/screenshots-ocr.txt", "Verification/logs/ui-screens.txt"]
+      "observedTarget": "页面可渲染（启动参数直达），真实点击路径未验证",
+      "status": "unverified",
+      "evidence": [
+        "Verification/screenshots-ocr.txt",
+        "Verification/logs/ui-screens.txt"
+      ],
+      "reason": "页面通过启动参数/直达路径渲染并截图；无 GUI 点击条件，真实入口点击、返回与再次进入未自动验证。"
     },
     {
       "id": "visual-core-pages",
@@ -83,7 +106,12 @@
         "icons": "unverified",
         "contentVisibility": "unverified"
       },
-      "evidence": ["Verification/screenshots/home.png", "Verification/screenshots/translate.png", "Verification/screenshots/settings.png", "Verification/screenshots-ocr.txt"]
+      "evidence": [
+        "Verification/screenshots/home.png",
+        "Verification/screenshots/translate.png",
+        "Verification/screenshots/settings.png",
+        "Verification/screenshots-ocr.txt"
+      ]
     },
     {
       "id": "automated-tests",
@@ -91,7 +119,9 @@
       "requirement": "单元/UI 自动化测试",
       "status": "unverified",
       "reason": "Xcode 27 + MLKit 8.0.0 无 arm64 模拟器切片；x86_64 测试目标与 arm64 测试运行器无法匹配。测试代码保留但未执行。",
-      "evidence": ["Verification/logs/tests-final4.log"]
+      "evidence": [
+        "Verification/logs/tests-final4.log"
+      ]
     }
   ]
 }
