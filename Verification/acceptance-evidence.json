@@ -1,0 +1,97 @@
+{
+  "sourceCommit": "1e6438e0f350d8c6b475b4a25a98a19d6754b1d7",
+  "checks": [
+    {
+      "id": "build-debug",
+      "kind": "build",
+      "requirement": "构建要求 / 固定架构 / 设备家族",
+      "status": "passed",
+      "evidence": ["Verification/logs/build.log"]
+    },
+    {
+      "id": "uid-family",
+      "kind": "build",
+      "requirement": "仅 iPhone（UIDeviceFamily=[1]）",
+      "status": "passed",
+      "evidence": ["Verification/app-extension-validation.json"]
+    },
+    {
+      "id": "pods-mlkit",
+      "kind": "build",
+      "requirement": "指定 Google ML Kit Translate 8.0.0 依赖安装",
+      "status": "passed",
+      "evidence": ["Verification/logs/pod-install.log", "Podfile", "Podfile.lock"]
+    },
+    {
+      "id": "speech-model-install",
+      "kind": "output",
+      "requirement": "sherpa-onnx 离线模型下载/校验/解压/安装",
+      "status": "passed",
+      "evidence": ["Verification/speech-model-install.txt"]
+    },
+    {
+      "id": "sherpa-engine",
+      "kind": "output",
+      "requirement": "sherpa-onnx 引擎与模型加载",
+      "status": "passed",
+      "evidence": ["Verification/logs/sherpa-engine.txt"]
+    },
+    {
+      "id": "mlkit-offline-download",
+      "kind": "output",
+      "requirement": "ML Kit 语言包下载与断网翻译",
+      "status": "unverified",
+      "reason": "当前网络无法访问 ML Kit 选中的 gvt1-cn.com 模型 CDN，下载超时；已保留功能并显示中文失败提示。",
+      "evidence": ["Verification/logs/mlkit-download.log"]
+    },
+    {
+      "id": "alternate-icons",
+      "kind": "visual",
+      "requirement": "19 套备选 App 图标与切换入口",
+      "status": "unverified",
+      "reason": "资源、Info.plist 与页面已配置；模拟器 setAlternateIconName 返回不支持，真机切换未验证。",
+      "evidence": ["Verification/logs/icon-switch.log", "Verification/screenshots/app-icons.png"]
+    },
+    {
+      "id": "app-extension",
+      "kind": "build",
+      "requirement": "App Extension 白名单与嵌入校验",
+      "status": "passed",
+      "evidence": ["Verification/app-extension-validation.json"]
+    },
+    {
+      "id": "route-home-translate-settings",
+      "kind": "route",
+      "requirement": "首页/翻译/设置等真实入口",
+      "entry": "首页入口与 qt-route 启动路径",
+      "expectedTarget": "对应功能页",
+      "observedTarget": "对应功能页（截图与 OCR）",
+      "status": "passed",
+      "evidence": ["Verification/screenshots-ocr.txt", "Verification/logs/ui-screens.txt"]
+    },
+    {
+      "id": "visual-core-pages",
+      "kind": "visual",
+      "requirement": "区域顺序、对齐、字号、色彩、遮挡与安全区",
+      "page": "首页/翻译/设置/离线/图标/会员/引导",
+      "state": "final",
+      "status": "unverified",
+      "reason": "执行模型不支持图像输入，只能完成截图与 OCR 文本核对，不能宣称视觉验收通过。",
+      "aspects": {
+        "layout": "unverified",
+        "typography": "unverified",
+        "icons": "unverified",
+        "contentVisibility": "unverified"
+      },
+      "evidence": ["Verification/screenshots/home.png", "Verification/screenshots/translate.png", "Verification/screenshots/settings.png", "Verification/screenshots-ocr.txt"]
+    },
+    {
+      "id": "automated-tests",
+      "kind": "output",
+      "requirement": "单元/UI 自动化测试",
+      "status": "unverified",
+      "reason": "Xcode 27 + MLKit 8.0.0 无 arm64 模拟器切片；x86_64 测试目标与 arm64 测试运行器无法匹配。测试代码保留但未执行。",
+      "evidence": ["Verification/logs/tests-final4.log"]
+    }
+  ]
+}

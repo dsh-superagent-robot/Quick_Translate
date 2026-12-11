@@ -1,0 +1,6 @@
+App 图标切换验证（iOS 18.2 模拟器，x86_64）
+配置：19 个 CFBundleAlternateIcons，每项 120/180 px 文件，主图标 AppIcon。
+页面：启动参数 qt-route=icons，OCR 识别到“更换 App 图标”与 19 个配色名称。
+运行时 setAlternateIconName("QTIconAmber")：NSCocoaErrorDomain 3328
+“所请求的操作未能完成，因为该功能不受支持。”
+结论：模拟器不支持备选图标切换；资源、Info.plist 与页面已就绪，真机切换未验证。

@@ -1,0 +1,5 @@
+sherpa-onnx 引擎加载验证（iOS 18.2 模拟器，x86_64）
+模型目录：Library/Application Support/com.acomia.acomous.aconative/qt-speech-models/v1/multilingual
+启动参数：-qt-test-sherpa
+结果：defaults 键 qt.test.sherpa = loaded
+说明：创建 OnlineRecognizer/OnlineStream，送入 0.1 秒静音并 finish，无崩溃；真机麦克风识别未验证。

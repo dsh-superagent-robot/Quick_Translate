@@ -1,0 +1,11 @@
+ML Kit 语言包下载验证（iOS 18.2 模拟器）
+时间：2026-12-11 23:10–23:11（Asia/Shanghai）
+结果：失败（未完成，非代码删除）
+
+系统日志关键片段（已脱敏，无凭据）：
+NSLocalizedDescription=请求超时。
+NSErrorFailingURLKey=https://rr4---sn-j5o76n7l.gvt1-cn.com/edgedl/translate/offline/v5/high/r29/en_zh.zip?...
+同一路径在 https://dl.google.com/translate/offline/v5/high/r29/en_zh.zip 可返回 HTTP 200。
+
+结论：ML Kit 选中的 gvt1-cn.com 模型 CDN 在当前网络不可达/超时，App 已显示中文失败文案并允许重试；
+语言包下载、三态与删除逻辑已实现，但“下载后断网翻译”未在本环境完成，状态记为 unverified，未删除功能。
