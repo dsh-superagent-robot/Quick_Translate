@@ -1,0 +1,2 @@
+POST /ai/trans from=auto to=zh model=gpt4omini
+{"code":0,"data":{"result":"你好，世界。"},"msg":""}

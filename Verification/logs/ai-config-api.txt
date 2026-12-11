@@ -1,0 +1,2 @@
+config endpoint returned encrypted payload length=376
+{"code":0,"data":{"thirty_party_api_key":"<redacted>","thirty_party_default_model":"deepseek-v4-1-flash-261017","thirty_party_provider":"https://api.weimeta.cn/v1/chat/completions"},"msg":"请求成功"}

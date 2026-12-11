@@ -1,0 +1,3 @@
+token endpoint returned encrypted payload length=312
+{"code":0,"data":{"baidu_translate_access_token":"<redacted>","baidu_translate_appid":"<redacted>","baidu_translate_secret_key":"<redacted>"},"msg":"请求成功"}
+baidu https reachable: 200
