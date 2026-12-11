@@ -1,0 +1,36 @@
+离线语音模型下载与安装验证（iOS 18.2 模拟器，x86_64）
+时间：2026-12-11 22:58–23:02（Asia/Shanghai）
+应用容器：com.acomia.acomous.aconative
+
+1. 下载归档（真实网络）
+- nemotron-model.tar.bz2：473,593,603 bytes
+- thai-indonesian-model.tar.bz2：258,251,808 bytes
+- SHA-256（宿主机同源归档复核）：
+  1b66ca9033683f581f0ec1773d94db4354a16b85cc53b350a09eb9d08e473008  nemotron-model.tar.bz2
+  98ce6209b55235fa847fccfb5ea0c44be520978477f39b76817d57a75ce3dffa  thai-indonesian-model.tar.bz2
+
+2. 断点/分块
+- App 使用 Range bytes=start-end、8 MiB 分块、45 秒请求超时、每归档最多 6 次重试、.part 断点文件。
+- 模拟器首次下载过程中重启 App 后，.part 保留并从已有长度续传（日志与容器文件可复核）。
+
+3. 解压与安装（AppleArchive + 自写 TAR 解析）
+- 安装标记：Library/Application Support/com.acomia.acomous.aconative/qt-speech-models/v1/.installed
+- multilingual/
+  decoder.int8.onnx   14,978,075 bytes
+  encoder.int8.onnx  657,601,403 bytes
+  joiner.int8.onnx     9,504,438 bytes
+  tokens.txt             131,440 bytes
+- thai-indonesian/
+  decoder.onnx        33,837,085 bytes
+  encoder.int8.onnx  296,583,597 bytes
+  joiner.int8.onnx     8,257,421 bytes
+  tokens.txt             195,244 bytes
+- 安装目录总大小约 995 MiB。
+
+4. 语言路由
+- 通用模型：ar,bg,cs,da,de,en,es,et,fi,fr,hi,hr,hu,it,ja,ko,nl,no,pl,pt,ro,ru,sk,sv,tr,uk,vi,zh；no 传 nb。
+- 泰语/印尼语使用 Zipformer 模型且不设置 language option。
+- 字幕层移除 <TH>/<ID>/<ZH>/<EN>/<VI>/<RU>/<JA>/<AR> 标签。
+
+5. 未验证
+- 真机麦克风实时识别、Apple→Sherpa 运行中切换、不同口音/噪声环境；模拟器无可用麦克风输入。

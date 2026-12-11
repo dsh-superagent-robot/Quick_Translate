@@ -1,0 +1,585 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -workspace Quick_Translate.xcworkspace -scheme Quick_Translate -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,name=iPhone 16 Pro,OS=18.2" -derivedDataPath ./DerivedData build
+
+Build settings from command line:
+    SDKROOT = iphonesimulator27.1
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (22 targets)
+    Target 'Quick_Translate' in project 'Quick_Translate'
+        ➜ Explicit dependency on target 'Pods-Quick_Translate' in project 'Pods'
+        ➜ Implicit dependency on target 'PromisesObjC' in project 'Pods' via options '-framework FBLPromises' in build setting 'OTHER_LDFLAGS'
+        ➜ Implicit dependency on target 'GTMSessionFetcher' in project 'Pods' via options '-framework GTMSessionFetcher' in build setting 'OTHER_LDFLAGS'
+        ➜ Implicit dependency on target 'GoogleDataTransport' in project 'Pods' via options '-framework GoogleDataTransport' in build setting 'OTHER_LDFLAGS'
+        ➜ Implicit dependency on target 'GoogleToolboxForMac' in project 'Pods' via options '-framework GoogleToolboxForMac' in build setting 'OTHER_LDFLAGS'
+        ➜ Implicit dependency on target 'GoogleUtilities' in project 'Pods' via options '-framework GoogleUtilities' in build setting 'OTHER_LDFLAGS'
+        ➜ Implicit dependency on target 'SSZipArchive' in project 'Pods' via options '-framework SSZipArchive' in build setting 'OTHER_LDFLAGS'
+        ➜ Implicit dependency on target 'nanopb' in project 'Pods' via options '-framework nanopb' in build setting 'OTHER_LDFLAGS'
+    Target 'Pods-Quick_Translate' in project 'Pods'
+        ➜ Explicit dependency on target 'GTMSessionFetcher' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleDataTransport' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleMLKit' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleToolboxForMac' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleUtilities' in project 'Pods'
+        ➜ Explicit dependency on target 'MLKitCommon' in project 'Pods'
+        ➜ Explicit dependency on target 'MLKitNaturalLanguage' in project 'Pods'
+        ➜ Explicit dependency on target 'MLKitTranslate' in project 'Pods'
+        ➜ Explicit dependency on target 'PromisesObjC' in project 'Pods'
+        ➜ Explicit dependency on target 'SSZipArchive' in project 'Pods'
+        ➜ Explicit dependency on target 'nanopb' in project 'Pods'
+    Target 'GoogleMLKit' in project 'Pods'
+        ➜ Explicit dependency on target 'MLKitCommon' in project 'Pods'
+        ➜ Explicit dependency on target 'MLKitTranslate' in project 'Pods'
+    Target 'MLKitTranslate' in project 'Pods'
+        ➜ Explicit dependency on target 'MLKitNaturalLanguage' in project 'Pods'
+        ➜ Explicit dependency on target 'MLKitTranslate-MLKitTranslate_resource' in project 'Pods'
+        ➜ Explicit dependency on target 'SSZipArchive' in project 'Pods'
+    Target 'SSZipArchive' in project 'Pods'
+        ➜ Explicit dependency on target 'SSZipArchive-SSZipArchive' in project 'Pods'
+    Target 'SSZipArchive-SSZipArchive' in project 'Pods' (no dependencies)
+    Target 'MLKitTranslate-MLKitTranslate_resource' in project 'Pods' (no dependencies)
+    Target 'MLKitNaturalLanguage' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleToolboxForMac' in project 'Pods'
+        ➜ Explicit dependency on target 'GTMSessionFetcher' in project 'Pods'
+        ➜ Explicit dependency on target 'MLKitCommon' in project 'Pods'
+    Target 'MLKitCommon' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleDataTransport' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleToolboxForMac' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleUtilities' in project 'Pods'
+        ➜ Explicit dependency on target 'GTMSessionFetcher' in project 'Pods'
+    Target 'GoogleUtilities' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleUtilities-GoogleUtilities_Privacy' in project 'Pods'
+    Target 'GoogleUtilities-GoogleUtilities_Privacy' in project 'Pods' (no dependencies)
+    Target 'GoogleToolboxForMac' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleToolboxForMac-GoogleToolboxForMac_Logger_Privacy' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleToolboxForMac-GoogleToolboxForMac_Privacy' in project 'Pods'
+    Target 'GoogleToolboxForMac-GoogleToolboxForMac_Privacy' in project 'Pods' (no dependencies)
+    Target 'GoogleToolboxForMac-GoogleToolboxForMac_Logger_Privacy' in project 'Pods' (no dependencies)
+    Target 'GoogleDataTransport' in project 'Pods'
+        ➜ Explicit dependency on target 'GoogleDataTransport-GoogleDataTransport_Privacy' in project 'Pods'
+        ➜ Explicit dependency on target 'PromisesObjC' in project 'Pods'
+        ➜ Explicit dependency on target 'nanopb' in project 'Pods'
+    Target 'nanopb' in project 'Pods'
+        ➜ Explicit dependency on target 'nanopb-nanopb_Privacy' in project 'Pods'
+    Target 'nanopb-nanopb_Privacy' in project 'Pods' (no dependencies)
+    Target 'PromisesObjC' in project 'Pods'
+        ➜ Explicit dependency on target 'PromisesObjC-FBLPromises_Privacy' in project 'Pods'
+    Target 'PromisesObjC-FBLPromises_Privacy' in project 'Pods' (no dependencies)
+    Target 'GoogleDataTransport-GoogleDataTransport_Privacy' in project 'Pods' (no dependencies)
+    Target 'GTMSessionFetcher' in project 'Pods'
+        ➜ Explicit dependency on target 'GTMSessionFetcher-GTMSessionFetcher_Core_Privacy' in project 'Pods'
+    Target 'GTMSessionFetcher-GTMSessionFetcher_Core_Privacy' in project 'Pods' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch x86_64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x objective-c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch x86_64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x objective-c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/libtool -V
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 558ae2cc2608c5d6ae92b7cd6801a7a1
+Build description path: /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/XCBuildData/558ae2cc2608c5d6ae92b7cd6801a7a1.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-8699adb1dd336b26511df848a716bd42-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-8699adb1dd336b26511df848a716bd42-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitNaturalLanguage
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitNaturalLanguage
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleMLKit
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleMLKit
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitCommon
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitCommon
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/nanopb.build/nanopb-all-non-framework-target-headers.hmap (in target 'nanopb' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/nanopb.build/nanopb-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/SSZipArchive.build/SSZipArchive-all-non-framework-target-headers.hmap (in target 'SSZipArchive' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/SSZipArchive.build/SSZipArchive-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleToolboxForMac-GoogleToolboxForMac_Logger_Privacy.build/GoogleToolboxForMac_Logger_Privacy-all-non-framework-target-headers.hmap (in target 'GoogleToolboxForMac-GoogleToolboxForMac_Logger_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleToolboxForMac-GoogleToolboxForMac_Logger_Privacy.build/GoogleToolboxForMac_Logger_Privacy-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleToolboxForMac.build/GoogleToolboxForMac-all-non-framework-target-headers.hmap (in target 'GoogleToolboxForMac' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleToolboxForMac.build/GoogleToolboxForMac-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/nanopb-nanopb_Privacy.build/nanopb_Privacy-all-non-framework-target-headers.hmap (in target 'nanopb-nanopb_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/nanopb-nanopb_Privacy.build/nanopb_Privacy-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/SSZipArchive-SSZipArchive.build/SSZipArchive-all-non-framework-target-headers.hmap (in target 'SSZipArchive-SSZipArchive' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/SSZipArchive-SSZipArchive.build/SSZipArchive-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/PromisesObjC-FBLPromises_Privacy.build/FBLPromises_Privacy-all-non-framework-target-headers.hmap (in target 'PromisesObjC-FBLPromises_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/PromisesObjC-FBLPromises_Privacy.build/FBLPromises_Privacy-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleUtilities-GoogleUtilities_Privacy.build/GoogleUtilities_Privacy-all-non-framework-target-headers.hmap (in target 'GoogleUtilities-GoogleUtilities_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleUtilities-GoogleUtilities_Privacy.build/GoogleUtilities_Privacy-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleDataTransport-GoogleDataTransport_Privacy.build/GoogleDataTransport_Privacy-all-non-framework-target-headers.hmap (in target 'GoogleDataTransport-GoogleDataTransport_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleDataTransport-GoogleDataTransport_Privacy.build/GoogleDataTransport_Privacy-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/PromisesObjC.build/FBLPromises-all-non-framework-target-headers.hmap (in target 'PromisesObjC' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/PromisesObjC.build/FBLPromises-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleUtilities.build/GoogleUtilities-all-non-framework-target-headers.hmap (in target 'GoogleUtilities' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleUtilities.build/GoogleUtilities-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleToolboxForMac-GoogleToolboxForMac_Privacy.build/GoogleToolboxForMac_Privacy-all-non-framework-target-headers.hmap (in target 'GoogleToolboxForMac-GoogleToolboxForMac_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleToolboxForMac-GoogleToolboxForMac_Privacy.build/GoogleToolboxForMac_Privacy-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GTMSessionFetcher.build/GTMSessionFetcher-all-non-framework-target-headers.hmap (in target 'GTMSessionFetcher' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GTMSessionFetcher.build/GTMSessionFetcher-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GTMSessionFetcher-GTMSessionFetcher_Core_Privacy.build/GTMSessionFetcher_Core_Privacy-all-non-framework-target-headers.hmap (in target 'GTMSessionFetcher-GTMSessionFetcher_Core_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GTMSessionFetcher-GTMSessionFetcher_Core_Privacy.build/GTMSessionFetcher_Core_Privacy-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleDataTransport.build/GoogleDataTransport-all-non-framework-target-headers.hmap (in target 'GoogleDataTransport' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/GoogleDataTransport.build/GoogleDataTransport-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Script-4C31083B0EFE1F5628251608.sh (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Script-4C31083B0EFE1F5628251608.sh
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Script-81F0A82E35A9570FE51CC931.sh (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Script-81F0A82E35A9570FE51CC931.sh
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.DependencyStaticMetadataFileList (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/OutputFileList-4C31083B0EFE1F5628251608-Pods-Quick_Translate-resources-Debug-output-files-444e77c619a1906e0d6c4e3df967d78a-resolved.xcfilelist (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/OutputFileList-4C31083B0EFE1F5628251608-Pods-Quick_Translate-resources-Debug-output-files-444e77c619a1906e0d6c4e3df967d78a-resolved.xcfilelist
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.DependencyMetadataFileList (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/InputFileList-4C31083B0EFE1F5628251608-Pods-Quick_Translate-resources-Debug-input-files-e8a81d06e65d6c8f34f50c9a9564b939-resolved.xcfilelist (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/InputFileList-4C31083B0EFE1F5628251608-Pods-Quick_Translate-resources-Debug-input-files-e8a81d06e65d6c8f34f50c9a9564b939-resolved.xcfilelist
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate.hmap (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate.DependencyMetadataFileList (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-own-target-headers.hmap (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-project-headers.hmap (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-project-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate.DependencyStaticMetadataFileList (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-generated-files.hmap (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-generated-files.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-all-target-headers.hmap (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-all-non-framework-target-headers.hmap (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+'-std=gnu11' -fobjc-arc -fmodules -gmodules '-fmodules-cache-path=/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex' '-fmodule-name=Pods_Quick_Translate' -fpascal-strings -O0 -fno-common '-DPOD_CONFIGURATION_DEBUG=1' '-DDEBUG=1' '-DCOCOAPODS=1' '-DPOD_CONFIGURATION_DEBUG=1' '-DDEBUG=1' '-DPB_FIELD_32BIT=1' '-DPB_NO_PACKED_STRUCTS=1' '-DPB_ENABLE_MALLOC=1' '-DOBJC_OLD_DISPATCH_PROTOTYPES=0' -fasm-blocks -g '-fobjc-abi-version=2' -fobjc-legacy-dispatch -iquote /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-generated-files.hmap -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-own-target-headers.hmap -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-all-non-framework-target-headers.hmap -ivfsoverlay /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-8699adb1dd336b26511df848a716bd42-VFS-iphonesimulator/all-product-headers.yaml -iquote /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-project-headers.hmap -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/include -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GTMSessionFetcher/GTMSessionFetcher.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleDataTransport/GoogleDataTransport.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac/GoogleToolboxForMac.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleUtilities/GoogleUtilities.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/PromisesObjC/FBLPromises.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/SSZipArchive/SSZipArchive.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/nanopb/nanopb.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Headers/Public -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Headers/Public/GoogleMLKit -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/GoogleMLKit/MLKitCore/Sources -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources-normal/x86_64 -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources/x86_64 -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GTMSessionFetcher -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleDataTransport -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleUtilities -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/PromisesObjC -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/SSZipArchive -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/nanopb -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitCommon/Frameworks -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitNaturalLanguage/Frameworks -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitTranslate/Frameworks
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate.LinkFileList (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate.LinkFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+'-std=gnu11' -fmodules -gmodules '-fmodules-cache-path=/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex' '-fmodule-name=Pods_Quick_Translate' -fpascal-strings -O0 -fno-common '-DPOD_CONFIGURATION_DEBUG=1' '-DDEBUG=1' '-DCOCOAPODS=1' '-DPOD_CONFIGURATION_DEBUG=1' '-DDEBUG=1' '-DPB_FIELD_32BIT=1' '-DPB_NO_PACKED_STRUCTS=1' '-DPB_ENABLE_MALLOC=1' -fasm-blocks -g -iquote /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-generated-files.hmap -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-own-target-headers.hmap -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-all-non-framework-target-headers.hmap -ivfsoverlay /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-8699adb1dd336b26511df848a716bd42-VFS-iphonesimulator/all-product-headers.yaml -iquote /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Pods_Quick_Translate-project-headers.hmap -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/include -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GTMSessionFetcher/GTMSessionFetcher.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleDataTransport/GoogleDataTransport.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac/GoogleToolboxForMac.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleUtilities/GoogleUtilities.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/PromisesObjC/FBLPromises.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/SSZipArchive/SSZipArchive.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/nanopb/nanopb.framework/Headers -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Headers/Public -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Headers/Public/GoogleMLKit -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/GoogleMLKit/MLKitCore/Sources -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources-normal/x86_64 -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources/x86_64 -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GTMSessionFetcher -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleDataTransport -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleUtilities -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/PromisesObjC -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/SSZipArchive -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/nanopb -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitCommon/Frameworks -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitNaturalLanguage/Frameworks -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitTranslate/Frameworks
+
+Copy /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/module.modulemap /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/Pods-Quick_Translate/Pods-Quick_Translate.modulemap (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/Pods-Quick_Translate/Pods-Quick_Translate.modulemap /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/module.modulemap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources/Pods_Quick_Translate_vers.c (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources/Pods_Quick_Translate_vers.c
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource.hmap (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource.hmap
+
+CpHeader /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Headers/Pods-Quick_Translate-umbrella.h /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/Pods-Quick_Translate/Pods-Quick_Translate-umbrella.h (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/Pods-Quick_Translate/Pods-Quick_Translate-umbrella.h /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Headers
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource.DependencyMetadataFileList (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource.DependencyStaticMetadataFileList (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource-project-headers.hmap (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource-project-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource-own-target-headers.hmap (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource-generated-files.hmap (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource-generated-files.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource-all-target-headers.hmap (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource-all-non-framework-target-headers.hmap (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/MLKitTranslate-MLKitTranslate_resource.build/MLKitTranslate_resource-all-non-framework-target-headers.hmap
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/nanopb/nanopb_Privacy.bundle/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/nanopb/ResourceBundle-nanopb_Privacy-nanopb-Info.plist (in target 'nanopb-nanopb_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/nanopb/ResourceBundle-nanopb_Privacy-nanopb-Info.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/nanopb/nanopb_Privacy.bundle/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/SSZipArchive/SSZipArchive.bundle/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/SSZipArchive/ResourceBundle-SSZipArchive-SSZipArchive-Info.plist (in target 'SSZipArchive-SSZipArchive' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/SSZipArchive/ResourceBundle-SSZipArchive-SSZipArchive-Info.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/SSZipArchive/SSZipArchive.bundle/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/PromisesObjC/FBLPromises_Privacy.bundle/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/PromisesObjC/ResourceBundle-FBLPromises_Privacy-PromisesObjC-Info.plist (in target 'PromisesObjC-FBLPromises_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/PromisesObjC/ResourceBundle-FBLPromises_Privacy-PromisesObjC-Info.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/PromisesObjC/FBLPromises_Privacy.bundle/Info.plist
+
+MkDir /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Headers (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    /bin/mkdir -p /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Headers
+
+MkDir /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    /bin/mkdir -p /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework
+
+MkDir /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    /bin/mkdir -p /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle
+
+Copy /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Modules/module.modulemap /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/module.modulemap (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/module.modulemap /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Modules
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleUtilities/GoogleUtilities_Privacy.bundle/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleUtilities/ResourceBundle-GoogleUtilities_Privacy-GoogleUtilities-Info.plist (in target 'GoogleUtilities-GoogleUtilities_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleUtilities/ResourceBundle-GoogleUtilities_Privacy-GoogleUtilities-Info.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleUtilities/GoogleUtilities_Privacy.bundle/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac/GoogleToolboxForMac_Logger_Privacy.bundle/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleToolboxForMac/ResourceBundle-GoogleToolboxForMac_Logger_Privacy-GoogleToolboxForMac-Info.plist (in target 'GoogleToolboxForMac-GoogleToolboxForMac_Logger_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleToolboxForMac/ResourceBundle-GoogleToolboxForMac_Logger_Privacy-GoogleToolboxForMac-Info.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac/GoogleToolboxForMac_Logger_Privacy.bundle/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleDataTransport/GoogleDataTransport_Privacy.bundle/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleDataTransport/ResourceBundle-GoogleDataTransport_Privacy-GoogleDataTransport-Info.plist (in target 'GoogleDataTransport-GoogleDataTransport_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleDataTransport/ResourceBundle-GoogleDataTransport_Privacy-GoogleDataTransport-Info.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleDataTransport/GoogleDataTransport_Privacy.bundle/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac/GoogleToolboxForMac_Privacy.bundle/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleToolboxForMac/ResourceBundle-GoogleToolboxForMac_Privacy-GoogleToolboxForMac-Info.plist (in target 'GoogleToolboxForMac-GoogleToolboxForMac_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleToolboxForMac/ResourceBundle-GoogleToolboxForMac_Privacy-GoogleToolboxForMac-Info.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac/GoogleToolboxForMac_Privacy.bundle/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GTMSessionFetcher/GTMSessionFetcher_Core_Privacy.bundle/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GTMSessionFetcher/ResourceBundle-GTMSessionFetcher_Core_Privacy-GTMSessionFetcher-Info.plist (in target 'GTMSessionFetcher-GTMSessionFetcher_Core_Privacy' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GTMSessionFetcher/ResourceBundle-GTMSessionFetcher_Core_Privacy-GTMSessionFetcher-Info.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GTMSessionFetcher/GTMSessionFetcher_Core_Privacy.bundle/Info.plist
+
+CpResource /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle/profiles_r29.json /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitTranslate/Resources/MLKitTranslate_resource/profiles_r29.json (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitTranslate/Resources/MLKitTranslate_resource/profiles_r29.json /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/MLKitTranslate/ResourceBundle-MLKitTranslate_resource-MLKitTranslate-Info.plist (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/MLKitTranslate/ResourceBundle-MLKitTranslate_resource-MLKitTranslate-Info.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle/Info.plist
+
+CpResource /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle/generated_rapid_response_client_defaults.json /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitTranslate/Resources/MLKitTranslate_resource/generated_rapid_response_client_defaults.json (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitTranslate/Resources/MLKitTranslate_resource/generated_rapid_response_client_defaults.json /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/nanopb/nanopb.framework/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/nanopb/nanopb-Info.plist (in target 'nanopb' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/nanopb/nanopb-Info.plist -producttype com.apple.product-type.framework -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/nanopb/nanopb.framework/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/SSZipArchive/SSZipArchive.framework/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/SSZipArchive/SSZipArchive-Info.plist (in target 'SSZipArchive' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/SSZipArchive/SSZipArchive-Info.plist -producttype com.apple.product-type.framework -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/SSZipArchive/SSZipArchive.framework/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/PromisesObjC/FBLPromises.framework/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/PromisesObjC/PromisesObjC-Info.plist (in target 'PromisesObjC' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/PromisesObjC/PromisesObjC-Info.plist -producttype com.apple.product-type.framework -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/PromisesObjC/FBLPromises.framework/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleUtilities/GoogleUtilities.framework/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleUtilities/GoogleUtilities-Info.plist (in target 'GoogleUtilities' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleUtilities/GoogleUtilities-Info.plist -producttype com.apple.product-type.framework -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleUtilities/GoogleUtilities.framework/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GTMSessionFetcher/GTMSessionFetcher.framework/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GTMSessionFetcher/GTMSessionFetcher-Info.plist (in target 'GTMSessionFetcher' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GTMSessionFetcher/GTMSessionFetcher-Info.plist -producttype com.apple.product-type.framework -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GTMSessionFetcher/GTMSessionFetcher.framework/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac/GoogleToolboxForMac.framework/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleToolboxForMac/GoogleToolboxForMac-Info.plist (in target 'GoogleToolboxForMac' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleToolboxForMac/GoogleToolboxForMac-Info.plist -producttype com.apple.product-type.framework -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac/GoogleToolboxForMac.framework/Info.plist
+
+RegisterExecutionPolicyException /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-RegisterExecutionPolicyException /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle
+
+Touch /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle (in target 'MLKitTranslate-MLKitTranslate_resource' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    /usr/bin/touch -c /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/MLKitTranslate/MLKitTranslate_resource.bundle
+
+ScanDependencies /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources/Pods_Quick_Translate_vers.c normal x86_64 c com.apple.compilers.llvm.clang.1_0.compiler (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    
+    Using response file: /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.o.scan -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c -ivfsstatcache /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -target x86_64-apple-ios16.0-simulator -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Werror\=deprecated-objc-isa-usage -Werror\=objc-root-class -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -fstrict-aliasing -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Index.noindex/DataStore @/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp -MMD -MT dependencies -MF /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.d --serialize-diagnostics /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.dia -c /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources/Pods_Quick_Translate_vers.c -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.o -index-unit-output-path /Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.o
+
+ScanDependencies /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/Pods-Quick_Translate/Pods-Quick_Translate-dummy.m normal x86_64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    
+    Using response file: /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.o.scan -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -target x86_64-apple-ios16.0-simulator -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Index.noindex/DataStore @/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.d --serialize-diagnostics /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.dia -c /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/Pods-Quick_Translate/Pods-Quick_Translate-dummy.m -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.o -index-unit-output-path /Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.o
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleDataTransport/GoogleDataTransport.framework/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleDataTransport/GoogleDataTransport-Info.plist (in target 'GoogleDataTransport' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/GoogleDataTransport/GoogleDataTransport-Info.plist -producttype com.apple.product-type.framework -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleDataTransport/GoogleDataTransport.framework/Info.plist
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/Pods-Quick_Translate/Pods-Quick_Translate-Info.plist (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/Pods-Quick_Translate/Pods-Quick_Translate-Info.plist -producttype com.apple.product-type.framework -expandbuildsettings -format binary -platform iphonesimulator -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Info.plist
+
+CompileC /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources/Pods_Quick_Translate_vers.c normal x86_64 c com.apple.compilers.llvm.clang.1_0.compiler (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    
+    Using response file: /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+    
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c -ivfsstatcache /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -target x86_64-apple-ios16.0-simulator -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Werror\=deprecated-objc-isa-usage -Werror\=objc-root-class -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -fstrict-aliasing -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Index.noindex/DataStore @/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp -MMD -MT dependencies -MF /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.d --serialize-diagnostics /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.dia -c /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/DerivedSources/Pods_Quick_Translate_vers.c -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.o -index-unit-output-path /Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_vers.o
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-29VNX5ONDA3ZY1EWANDQYT1IY.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-29VNX5ONDA3ZY1EWANDQYT1IY.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_AvailabilityInternal-8YRSOMP3A9QDMVJIPH55HMD31.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_AvailabilityInternal-8YRSOMP3A9QDMVJIPH55HMD31.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-A813GRINVZB7ARX6XMXW2ND45.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-A813GRINVZB7ARX6XMXW2ND45.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-78VVCCR546232LPXYDAKAYZT0.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-78VVCCR546232LPXYDAKAYZT0.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-15L99ZLCXO3IRJO7ABQJIPTC6.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-15L99ZLCXO3IRJO7ABQJIPTC6.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-938HLYNBR7NO0FJGUI4XZXP7A.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-938HLYNBR7NO0FJGUI4XZXP7A.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-1QW50EM2U8IOB5UTZOUMKP8HC.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-1QW50EM2U8IOB5UTZOUMKP8HC.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation1-BX9KQJ1RPYSIKAJFVP3DL94OG.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation1-BX9KQJ1RPYSIKAJFVP3DL94OG.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation2-YEDRVE8RF15U6UITF665WH99.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation2-YEDRVE8RF15U6UITF665WH99.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-99STCRG6CKZT7O5LSUUNR6XOD.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-99STCRG6CKZT7O5LSUUNR6XOD.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-5I2CRP5C10GA9JPPY2XPLNTMK.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-5I2CRP5C10GA9JPPY2XPLNTMK.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation3-E9TX5XQQV4FMXZBCKTL6PZV4W.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation3-E9TX5XQQV4FMXZBCKTL6PZV4W.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-95M2QRIS1ELRNQUUR1UVY6BM.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-95M2QRIS1ELRNQUUR1UVY6BM.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-7IWOWC5QMWNJXJC2QWGTH7BLM.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-7IWOWC5QMWNJXJC2QWGTH7BLM.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-E3NA3OOZLJV8ZZ7S58XLQD9EH.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-E3NA3OOZLJV8ZZ7S58XLQD9EH.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-ACOF8H98PPGBQQ89OX3F9PAHS.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-ACOF8H98PPGBQQ89OX3F9PAHS.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-CLBHZDHUXZFL2P979FL80BMW2.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-CLBHZDHUXZFL2P979FL80BMW2.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-9C2OI0EHHJW1PKTQTE5D9J4WD.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-9C2OI0EHHJW1PKTQTE5D9J4WD.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-BMYS4RV73VEOW7F6S95MKV2JX.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-BMYS4RV73VEOW7F6S95MKV2JX.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-J9DO1A0PKQDCK0HU6U4O4PXL.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-J9DO1A0PKQDCK0HU6U4O4PXL.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-7GIMD46V7KUP59S91SGLVYLS.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-7GIMD46V7KUP59S91SGLVYLS.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-F3NOLS9MHOU0KX4SMGB5PF2OZ.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-F3NOLS9MHOU0KX4SMGB5PF2OZ.scan
+
+PrecompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-ENX3OTI3W9K3Y6B3VWYP72OGV.scan
+    cd /
+    builtin-precompileModule /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-ENX3OTI3W9K3Y6B3VWYP72OGV.scan
+
+CompileC /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/Pods-Quick_Translate/Pods-Quick_Translate-dummy.m normal x86_64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    
+    Using response file: /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -target x86_64-apple-ios16.0-simulator -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Index.noindex/DataStore @/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.d --serialize-diagnostics /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.dia -c /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/Target\ Support\ Files/Pods-Quick_Translate/Pods-Quick_Translate-dummy.m -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.o -index-unit-output-path /Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods-Quick_Translate-dummy.o
+
+Libtool /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Pods_Quick_Translate normal (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/libtool -static -arch_only x86_64 -D -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -L/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/usr/lib/swift -filelist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate.LinkFileList -dependency_info /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/Pods-Quick_Translate.build/Objects-normal/x86_64/Pods_Quick_Translate_libtool_dependency_info.dat -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Pods_Quick_Translate
+
+CodeSign /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework
+note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-Quick_Translate' from project 'Pods')
+
+RegisterExecutionPolicyException /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    builtin-RegisterExecutionPolicyException /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework
+
+Touch /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework (in target 'Pods-Quick_Translate' from project 'Pods')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods
+    /usr/bin/touch -c /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework
+
+PhaseScriptExecution [CP]\ Check\ Pods\ Manifest.lock /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Script-81F0A82E35A9570FE51CC931.sh (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    /bin/sh -c /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Script-81F0A82E35A9570FE51CC931.sh
+
+Ld /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/Quick_Translate.debug.dylib normal (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/usr/lib/swift -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GTMSessionFetcher -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleDataTransport -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleToolboxForMac -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/GoogleUtilities -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/PromisesObjC -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/SSZipArchive -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/nanopb -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitCommon/Frameworks -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitNaturalLanguage/Frameworks -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitTranslate/Frameworks -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Vendor -FVendor -filelist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.LinkFileList -install_name @rpath/Quick_Translate.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.swiftmodule -ObjC -lc++ -liconv -lsqlite3 -lz -framework CoreTelephony -framework FBLPromises -framework Foundation -framework GTMSessionFetcher -framework GoogleDataTransport -framework GoogleToolboxForMac -framework GoogleUtilities -framework LocalAuthentication -framework MLKitCommon -framework MLKitNaturalLanguage -framework MLKitTranslate -framework SSZipArchive -framework Security -framework SystemConfiguration -framework nanopb -lc++ -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -framework SherpaOnnxC -framework onnxruntime -framework Pods_Quick_Translate -Xlinker -no_adhoc_codesign -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/Quick_Translate.debug.dylib
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj: Quick_Translate: ld: warning: ignoring file '/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Pods_Quick_Translate(Pods-Quick_Translate-dummy.o)': found architecture 'x86_64', required architecture 'arm64'
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj: Quick_Translate: ld: warning: ignoring file '/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Pods_Quick_Translate.framework/Pods_Quick_Translate(Pods_Quick_Translate_vers.o)': found architecture 'x86_64', required architecture 'arm64'
+ld: building for 'iOS-simulator', but linking in object file (/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Pods/MLKitCommon/Frameworks/MLKitCommon.framework/MLKitCommon[arm64][2](MLKAnalyticsLogger.o)) built for 'iOS'
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj: Quick_Translate: clang: error: linker command failed with exit code 1 (use -v to see invocation)
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Info.plist (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_generated_info.plist -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/Info.plist
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+note: Removed stale file '/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/InputFileList-65F7FB5602244A2DA680DA17-Pods-Quick_Translate-resources-Debug-input-files-e8a81d06e65d6c8f34f50c9a9564b939-resolved.xcfilelist'
+
+note: Removed stale file '/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/OutputFileList-65F7FB5602244A2DA680DA17-Pods-Quick_Translate-resources-Debug-output-files-444e77c619a1906e0d6c4e3df967d78a-resolved.xcfilelist'
+
+note: Removed stale file '/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Script-27EFFDCC853E679DB88BE27C.sh'
+
+note: Removed stale file '/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Script-65F7FB5602244A2DA680DA17.sh'
+
+note: Run script build phase 'Fix ONNX Runtime MinimumOSVersion' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Quick_Translate' from project 'Quick_Translate')
+** BUILD FAILED **
+
+
+The following build commands failed:
+	Ld /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/Quick_Translate.debug.dylib normal (in target 'Quick_Translate' from project 'Quick_Translate')
+	Building workspace Quick_Translate with scheme Quick_Translate and configuration Debug
+(2 failures)

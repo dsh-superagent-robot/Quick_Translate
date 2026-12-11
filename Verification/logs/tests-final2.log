@@ -1,0 +1,9 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test -workspace Quick_Translate.xcworkspace -scheme Quick_Translate -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,id=C77C9031-1D55-4C92-83DF-0300CFC22F42" -arch x86_64 -derivedDataPath ./DerivedData
+
+Build settings from command line:
+    ARCHS = x86_64
+    SDKROOT = iphonesimulator27.1
+
+2026-12-11 23:02:48.928 xcodebuild[93500:1700314] Writing error result bundle to /var/folders/9b/_yq6jnm56hz24g0b68h_b7s40000gn/T/ResultBundle_2026-11-12_23-02-0048.xcresult
+xcodebuild: error: destination implies architecture, architecture must not also be specified.

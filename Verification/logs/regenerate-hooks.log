@@ -1,0 +1,26 @@
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+Analyzing dependencies
+Downloading dependencies
+Generating Pods project
+Integrating client project
+Pod installation complete! There is 1 dependency from the Podfile and 11 total pods installed.
+
+[!] The `Quick_Translate [Debug]` target overrides the `FRAMEWORK_SEARCH_PATHS` build setting defined in `Pods/Target Support Files/Pods-Quick_Translate/Pods-Quick_Translate.debug.xcconfig'. This can lead to problems with the CocoaPods installation
+
+[!] The `Quick_Translate [Debug]` target overrides the `EXCLUDED_ARCHS[sdk=iphonesimulator*]` build setting defined in `Pods/Target Support Files/Pods-Quick_Translate/Pods-Quick_Translate.debug.xcconfig'. This can lead to problems with the CocoaPods installation
+
+[!] The `Quick_Translate [Release]` target overrides the `FRAMEWORK_SEARCH_PATHS` build setting defined in `Pods/Target Support Files/Pods-Quick_Translate/Pods-Quick_Translate.release.xcconfig'. This can lead to problems with the CocoaPods installation
+
+[!] The `Quick_Translate [Release]` target overrides the `EXCLUDED_ARCHS[sdk=iphonesimulator*]` build setting defined in `Pods/Target Support Files/Pods-Quick_Translate/Pods-Quick_Translate.release.xcconfig'. This can lead to problems with the CocoaPods installation
+    - Use the `$(inherited)` flag, or
+    - Remove the build settings from the target.
+    - Use the `$(inherited)` flag, or
+    - Remove the build settings from the target.
+    - Use the `$(inherited)` flag, or
+    - Remove the build settings from the target.
+    - Use the `$(inherited)` flag, or
+    - Remove the build settings from the target.
+CocoaPods aggregate dependency ensured.

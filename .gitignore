@@ -1,2 +1,7 @@
 /build/
 /DerivedData/
+/Pods/
+/Quick_Translate.xcworkspace/
+*.xcuserstate
+xcuserdata/
+.DS_Store

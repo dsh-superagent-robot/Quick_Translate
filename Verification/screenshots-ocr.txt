@@ -1,0 +1,44 @@
+== Verification/screenshots/app-icons.png
+09:41 | 更换 App 图标 | 选择喜欢颜色风格 | 文 | 默认 | 青色 | 金色 | 文 | 浅绿 | 文 | 粉色 | 文 | A | 红宝石 | 文 | 琥坦 | ★A | 深夾 | 文 | A | 靛蓝 | 文 | A | 青柠 | 文 | 彩虹 | 文 | A | 日落 | 文 | A | 珊瑚枌 | 翡翠 | 文 | 薰衣草 | 文 | 午夜蓝 | 文 | 紫色 | 文 | A | 橘色
+== Verification/screenshots/camera.png
+09:41 | 相机不可用 | 当前设备没有可用摄像头，可从相册选择图片进行翻译。 | 从相册选择
+== Verification/screenshots/chat.png
+09:41 | 灵犀 AI | 我能帮你做什么？ | 翻译、解释、润色、对话练习，都可以交给我。 | 解释一下这句话的语境 | 帮我把这段话写得更礼貌 | 中英互译时有哪些常见误区？ | 给我三个日常英语表达 | 问我任何语言问题… | 今日剩余5次免费对话 | 7 | 7
+== Verification/screenshots/conversation.png
+09:41 | 三の0 | 对话翻译 | 免提模式 | 中文（简体） | 正在聆听 | 米 | 英语 | 点按切换 | D000） | 开始一段对话 | 选择方向后点按麦克风说话，译文会自动朗读。 | 选择对话模式 | 免提模式 | 当前 | 无需反复点按，说完一句自动继续聆听。 | 手动模式 | 点按开始、再次点按结束，完全掌控 | 对话节奏。 | 稍后选择
+== Verification/screenshots/device-info.png
+09:41 | ミ〃口. | 设备详情 | 当前运行环境 | 设备型号 | 系统版本 | App 版本 | Bundle ID | 客服邮箱 | iPhone | iOS 18.2 | 1.0.0 | com.acomia.acomous.aconative | wangyingying_dev@163.com
+== Verification/screenshots/favorites.png
+09:41 | 三の | 我的收藏 | 1条记录 | 历史 | 搜索原文或译文 | 收藏 | 英语 →中文（简体） | 文本翻译 | The best way to predict the future is to create it. | 预测未来最好的方式，就是亲手创造它。
+== Verification/screenshots/history.png
+09:41 | 历史记录 | 9条记录 | 历史 | 收藏 | Q 搜索原文或译文 | 中文（简体）→英语 | Hello worla | Greetings, World. | 文本翻译 | 中文（简体）→英语 | 文本翻译 | Hello world | Greetings, universe. | 中文（简体）→英语 | 文本翻译 | Hello world | Greetings, universe. | 中文（简体）→英语 | 文本翻译 | The best way to predict the future is to create it. | The most effective means of anticipating the future... | 中文（简体）→英语 | 文本翻译 | Hello worla | Greetings, universe. | 中文（简体）→英语 | 文本翻译 | The best way to predict the future is to create it. | The most effective means of forecasting the future... | 英语 → 中文（简体） | 文本翻译 | Ine pest way to precict the future | Jis to create it.
+== Verification/screenshots/home.png
+09:41 | 译 | 便捷翻译 | 你好，欢迎回来 | 今天想翻译什么？ | 目 文本翻译 | 输入文字，即刻获得自然译文 | 中文（简体）→英语 | 7 | 拍照翻译 | 识别图片中的文字 | 语音翻译 | 开口即译，自然表达 | 对话翻译 | 面对面交流无障碍 | ① | 历史记录 | 找回每一次翻译 | 灵犀 AI | AI | 提问、润色、解释，一站式语言助手 | 最近翻译 | 中文（简体）→英语 | Hello woria | Greetinas. worl | 查看全部
+== Verification/screenshots/language.png
+09:41 | 选择目标语言 | 中文（简体） | 点击下方选择 | Q | 搜索语言 | 米 | 中文（简体） | Chinese （Simplified） | 中文（繁体） | Chinese （Traditional） | 英语 | English | 日语 | Japanese | 韩语 | Korean | French | 德语 | German | 西班牙语 | Spanish | 俄语 | Russian | 阿拉伯语 | Arapic | 三三の | 米英语 | 点击下方选择 | 不支持
+== Verification/screenshots/model.png
+09:41 | 选择翻译模型 | 模型会影响译文风格与质量 | 极速翻译 | GPT-40 mini•日常文本首选 | く | 深度翻译 | DeepSeek•中文语境优化 | 豆包翻译 | 豆包。自然口语表达 | 专业翻译 | 会员 | GPT-40・高质量长文本 | 旗舰翻译 | 会员 | GPT-4・复杂语义精翻
+== Verification/screenshots/more-settings.png
+09:41 | 更多设置 | 通知、隐私与设备信息 | 通知与隐私 | 通知 | 个性化广告 | 隐私设置 | 条款与隐私 | 关于设备 | ★ | 设备详情 | 评价便捷翻译 | 8 | Siri快捷指令
+== Verification/screenshots/offline-packs.png
+09:41 | 离线语言包 | 下载后无网也能翻译 | •中文（简体）→米 英语 | 当前语言对 | 支持语言 | 國中文（简体） | 下载 | ※ | 中文（繁体） | 不支持离线 | 米 | 英语 | 已下载 | 10日语 | 下载 | 韩语 | 下载 | 口法语 | 下载 | 德语 | 下载 | 西班牙语 | 下载 | 俄语 | 下载 | 阿拉伯语 | 下载 | 葡萄牙语 | 下载 | 下载当前语言对 | 下载 | 不支持 | 内置 | 下载 | 下载 | 下载 | 下载 | 下载 | 下载 | 下载 | 下载
+== Verification/screenshots/onboarding.png
+09:41 | 跳过 | 详 | 欢迎使用便捷翻译 | 文本、拍照、语音与对话，一次翻译所有场景。 | 继续
+== Verification/screenshots/paywall.png
+09:41 | 三O | 解锁全部功能 | 无限对话、专业翻译模型与全部 AI能力 | 国 | 山 | 无限灵犀 AI对话 | 专业翻译模型与 AI语境解析 | 词典、例句、语气与音译全解锁 | 语音与对话翻译不中断 | 历史记录 PDF 导出与收臧同步 | 周会员 | 推荐 | 前3天免费，之后 US$4.99/周 | US$4.99 | 年会员 | 更划算 | 一次订阅，全年畅享 | US$39.99 | 免费试用3天 | 恢复购头 | ： 隐松政策 使用条款 | 订阅将通过 Apple 账户自动续费，可在系统设置中随时取消。付款确认后， | 当前周期结束前24 小时会自动续订。
+== Verification/screenshots/privacy-settings.png
+09:41 | 隐私设置 | 控制数据使用方式 | 分享分析数据 | 帮助我们了解功能使用情况，不包含翻译内容。 | 个性化广告 | 根据使用偏好展示更相关的广告。 | 分享性能数据 | 发送崩溃与性能诊断信息。 | 以上设置为本地偏好；接入账号或服务端配置后将同步。
+== Verification/screenshots/reading.png
+09:41 | 阅读模式 | 中文（简体）→英语 | 原文 | Hello worla | 中文（简体） | 详文 | Greetings, world. | 米英语 | 含义 | 含义获取失败，请重试 | 重试 | 复制 | ★ | 收藏 | 凸 | 分享 | 删除
+== Verification/screenshots/settings.png
+09:41 | 设置 | 翻译偏好、订阅与支持 | 翻译设置 | e | 格式 | 翻译语言 | 翻译模型 | AI 语境化 | AI音译 | AI语音 | 音译 | 离线语言包 | 外观与声音 | 二） | ① | 主题 | 更换 App 图标 | 外观模式 | 音效 | 显示最近记录 | 显示建议词 | 数据 | 清空历史 | 三の0 | 中文（简体）→英语＞ | 极速翻译＞ | 端上翻译＞ | 经典蓝＞ | 19 种配色＞ | 跟随系统
+== Verification/screenshots/terms-privacy.png
+09:41 | 条款与隐私 | 使用前请阅读 | 使用条款 | 便捷翻译提供文本、拍照、语音与对话翻译能力。AI生成 | 内容可能存在偏差，请核对后使用。订阅由 App Store 管 | 理，可随时在系统设置中取消。 | 隐私政策 | 翻译内容仅用于完成本次翻译与本地历史记录。相机、麦克 | 风与语音识别权限仅在你主动使用时调用。不会出售你的个 | 人信息。 | 隐私设置 | 查看完整隐私政策
+== Verification/screenshots/theme.png
+09:41 | ミッ0 | 主题与外观 | 选择喜欢色彩风格 | 经典蓝 | 清晰、专注的默认主题 | 蜜橘橙 | 温暖、明快钓橙色主题 | 外观模式 | 跟随系统 | 浅色 | 深色 | 主题说明 | 主题会同步影响按钮、强调色与背景渐变。深色模式会同时 | 应用系统语义色，确保文字与背景清晰可读。
+== Verification/screenshots/translate.png
+09:41 | 三三の | 中文（简体） | 英语 | 導 | 原文 | ★ AI改与 | 输入或粘贴需要翻译的文字… | 0字 | 最近记录 | Hello world | Greetings, world. | 全部 | 中文（简体）→英语 | Hello worid | Greetings, universe. | 中文（简体）→英语 | Hello world | Greetings, universe. | 中文（简体）→ 英语 | ••• | 更多 | 拍照 | 粘贴 | 朗读
+== Verification/screenshots/voice.png
+09:41 | 三の | 语音翻译 | 开口说话，自动识别并翻译 | •中文（简体）→米 英语 | 切换 | 点按麦克风开始说话
+== Verification/screenshots/writing.png
+09:41 | ミの | AI写作工具 | 改写、润色与回复，写回翻译输入框 | 语法纠错 | 生成回复 | 改写 | 原始文本 | 语气与长度 | 保持原样 | 幽默 | 扩展 | 纠正语法 | 俏皮 | 友好 | 简单 | 专业 | 精简 | 生成改写

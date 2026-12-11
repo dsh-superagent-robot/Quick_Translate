@@ -1,0 +1,12 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test -workspace Quick_Translate.xcworkspace -scheme Quick_Translate -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,id=C77C9031-1D55-4C92-83DF-0300CFC22F42" ARCHS=x86_64 ONLY_ACTIVE_ARCH=NO VALID_ARCHS=x86_64 -derivedDataPath ./DerivedData
+
+Build settings from command line:
+    ARCHS = x86_64
+    ONLY_ACTIVE_ARCH = NO
+    SDKROOT = iphonesimulator27.1
+    VALID_ARCHS = x86_64
+
+2026-12-11 23:03:12.838 xcodebuild[93711:1701533] Writing error result bundle to /var/folders/9b/_yq6jnm56hz24g0b68h_b7s40000gn/T/ResultBundle_2026-11-12_23-03-0012.xcresult
+xcodebuild: error: Failed to build workspace Quick_Translate with scheme Quick_Translate.: Cannot test target “Quick_TranslateTests” on “iPhone 16 Pro”: Quick_TranslateTests does not support any of iPhone 16 Pro’s architectures: arm64
+Cannot test target “Quick_TranslateUITests” on “iPhone 16 Pro”: Quick_TranslateUITests does not support any of iPhone 16 Pro’s architectures: arm64

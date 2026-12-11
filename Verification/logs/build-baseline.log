@@ -1,0 +1,820 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project Quick_Translate.xcodeproj -scheme Quick_Translate -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,name=iPhone 16 Pro,OS=18.2" -derivedDataPath ./DerivedData build
+
+Build settings from command line:
+    SDKROOT = iphonesimulator27.1
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Quick_Translate' in project 'Quick_Translate' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 10851db64870c2ae7e4d7e0401748838
+Build description path: /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/XCBuildData/10851db64870c2ae7e4d7e0401748838.xcbuilddata
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/CompilationCache.noindex
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/CompilationCache.noindex
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate-a4a5bb9039e44d9603c8f72a8a845cb2-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Quick_Translate.xcodeproj
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate-a4a5bb9039e44d9603c8f72a8a845cb2-VFS-iphonesimulator/all-product-headers.yaml
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-project-headers.hmap (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-project-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.DependencyMetadataFileList (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-own-target-headers.hmap (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.hmap (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-all-target-headers.hmap (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.DependencyStaticMetadataFileList (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-all-non-framework-target-headers.hmap (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-generated-files.hmap (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-generated-files.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-DebugDylibPath-normal-arm64.txt (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-DebugDylibInstallName-normal-arm64.txt (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate_const_extract_protocols.json (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.SwiftFileList (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.SwiftFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.SwiftConstValuesFileList (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-OutputFileMap.json (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.LinkFileList (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.LinkFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/7187679823f38a2a940e0043cdf9d637-common-args.resp (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+'-std=gnu11' -fmodules -gmodules '-fmodules-cache-path=/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex' -fpascal-strings -O0 -fno-common '-DDEBUG=1' -g -iquote /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-generated-files.hmap -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-own-target-headers.hmap -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-all-target-headers.hmap -iquote /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-project-headers.hmap -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/include -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources-normal/arm64 -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/arm64 -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator
+
+MkDir /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    /bin/mkdir -p /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/Entitlements-Simulated.plist (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/Entitlements-Simulated.plist
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/Quick_Translate_vers.c (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    write-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/Quick_Translate_vers.c
+
+ProcessProductPackaging "" /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.app-Simulated.xcent (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "87LBBKNAGS.com.acomia.acomous.aconative";
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.app-Simulated.xcent
+
+ProcessProductPackagingDER /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.app-Simulated.xcent /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.app-Simulated.xcent.der (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    /usr/bin/derq query -f xml -i /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.app-Simulated.xcent -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.app-Simulated.xcent.der --raw
+
+Ld /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/__preview.dylib normal (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/Quick_Translate.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/__preview.dylib
+
+GenerateAssetSymbols /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Assets.xcassets (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Assets.xcassets --compile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_dependencies --output-partial-info-plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator --bundle-identifier com.acomia.acomous.aconative --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+MkDir /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_output/unthinned (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    /bin/mkdir -p /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_output/unthinned
+
+MkDir /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_output/thinned (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    /bin/mkdir -p /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_output/thinned
+
+CompileAssetCatalogVariant thinned /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Assets.xcassets (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Assets.xcassets --compile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone17,1 --filter-for-device-os-version 18.2 --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_generated_info.plist_thinned
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Quick_Translate normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Quick_Translate -Onone @/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-9NGNPA8BX929JQXFSJHGVI0U8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_StoreKit_SwiftUI-1XK35F34XG16X0A6YG00V2RDJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-D772GZ8QM050GT5Y68GYXVQ12.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-2EFJU264XJ08QAZ8FQBIXWBZ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-24M5H1W88QNLHGOYNQAQ9O4BA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-9MK9P7YFACI7BA0OZYE1WET68.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/ptrauth-6IXBA6IWHS1GWK9718Y90MY0G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-DQ9NUG5CN66GBKNSL41XLSSI3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-6U8775IG80O56J7VBL6YB8H3U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-E381JG84KD5E3U5R73NLBUF15.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-IRYWG6BFNGIVOBLZQM9LZ1Q7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-4FWEWHT2VV68GW0GH27EOQFEY.pcm
+
+LinkAssetCatalog /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Assets.xcassets (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-linkAssetCatalog --thinned /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_output/thinned --thinned-dependencies /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_generated_info.plist_unthinned --output /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app --plist-output /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/AppIcon60x60@2x.png (in target 'Quick_Translate' from project 'Quick_Translate')
+note: Emplaced /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/AppIcon76x76@2x~ipad.png (in target 'Quick_Translate' from project 'Quick_Translate')
+note: Emplaced /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/Assets.car (in target 'Quick_Translate' from project 'Quick_Translate')
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/Info.plist /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Info.plist (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/assetcatalog_generated_info.plist -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/Quick_Translate.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/ExtensionFoundation-F1P6NLINI7U0DN46RIF4P4SMX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-3Y7DMCM7H6CWQSAWDIPY4B21J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-5CG8U818P73LNBRRS7L0HATMX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-F0SF2KF8TQI8AZCJNGZ72TSOC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/string_h-36CVMFTJSB3L0EL50X1O4OR9O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/sys_types-3W6JZWB2G54AXMYNF0C8DFUPO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-4E5UBDJY8PAPSMTPT93ADZZLY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-AADLQGP7DYZ3X8P5TBPGTQZYF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-A4BSIP28N387Z96L41KG30QPH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-F5AWBORPZQM4IUX1YUMHTGQP3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-1R995LEVM5RU67XS66DJUS2Z9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CommonCrypto-B5C1NXK73MA3ZM37UETSWRRF1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Darwin-EVJ914CSXUX2SA0508W4BAP40.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/simd-3L3XSYUKWTY7ZGS2XL99B5CGE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-2YM49XH2JPWDF56O48KQZ1YIQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/MachO-45COTHYC8ZB676NU2O1U30VK9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/os_object-4MSU31TY9GI6UN7J6FZLC4UYT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Spatial-3Q8LSLXVYZMA89EU83P1SULCX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-6PDQ9UHN86ECHRZWN1FDPHDL2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Dispatch-5KEJ65R3ZZY3YZ85LM07GM05P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/XPC-AYDQLK6DZD6KCVQ5RMLZ71XXT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/dnssd-5NH2EL6VAKWPIJ6W9F6M4STSK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-68QHL2FI8VKN1C3T26120X1YC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/os-B16FCANWMEJ2ICVPIFUB9PEZI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreAudioTypes-8I4IKIJRQX2QZMS777D968D2I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreGraphics-60LTP2SZPU48U7HDNTUT8AYSG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-D8KTIH0614BRQIWQBOCKAKSJQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Security-396WNLVIYIN515FKV5N7OUGFP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreAudio-ABNV2YVNY8VXM6H2VKR7YYDIB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Foundation-EI80X3HE8STKKE7JC3E0UN05Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/ImageIO-8Y2PNKG6QD9N7Q6M6OPJJ3989.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreText-EFGK6S2MNCHU4KIJT4J2KW45K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/_LocationEssentials-5DOR5Y4C88AO67C36KLP2AY4B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreTransferable-9DSV755J1BQGR40QI3YD3S67I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Translation-7O8QKOKZ453G633TT8AZPG74T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/UserNotifications-5OR0X0JTOJDXZ1NVGIUB69RQU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/BackgroundAssets-5EBI7ZHA33VPMRWHOHTRUD6PI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Accessibility-CHCCBOL8Q469PPEXYZ7KJZY38.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreData-23LSUHD8B4KS7R27WPY1RG1BA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreMIDI-8DB79OXYKO4S3T54NZDKXFNO2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/NaturalLanguage-7M69KVS9ZH5UTWQM0XHDH3Y4J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/AppIntents-VZGSB08RFG73MRG9ZDEM8CZY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Network-EDWEZWAA7SRM9LT6ZTN5U11CW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/AppIntentsTypeSupport-83SIH8H1Z92QM7NWXL48ISAG4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/OSLog-89P3CFCTQCRE340GL55MZPEJC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Symbols-8JZNYO58Q5R8LMC02QH50BCZQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/FileProvider-6VHN9606E68OO1R7FAVJLFXQB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/UIUtilities-6OULWSP8YVNNYUIARSFBOVII0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/OpenGLES-XNHSKFNEQ64KDGO0V2L3R0ZZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/LocalAuthentication-5J3R21S1FCQN6RQ29Y7GHQQWJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/IOSurface-54WM1OFL9U88E6TRZHGJW9CBC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-1BPXIN084A8BD27AX5W4IYBU5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/RelevanceKit-DVK3L56R53PQRMA71WOVZR69Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreLocation-1Q930J5R5KQAASDLRH0OISAB1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/DataDetection-4QBSBMFJLQD7XXKBGE9RFX3SS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/AVRouting-424YW7LA3EYJ6X98RQWFEQDTZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/AudioToolbox-7MBGFVB09H6860AN5ETO28W5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Metal-53I3RC5BPOHYB30N0GUTO1S45.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreSpotlight-DG05EI0X3IJ4M970T53HCIEVN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreMotion-BUBP725Z2SR3PTQF1R33BEGRE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CloudKit-DTNL065Y8EBQ3J3OSYQWLYKG3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreVideo-1ME0OROMXW0MM2O2EZYKMAP97.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreImage-4E6ZYHG5N1T3MPXR7S690514P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/QuartzCore-CS7D1YK8NVIPXWMW2KHVFSR72.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/CoreMedia-39MH9EWU50HPF6TFWLS03NIHD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/SwiftUICore-DTUMH7E4I5RGSYZ77FAEHJY95.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/UIKit-8CV80DBBB506T6E51749CFNLL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/AVFAudio-E6MURHNWD2YPIB8S3G95A56ET.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/VideoToolbox-DI2S2M18SUJ0SRY68JDVI5IEG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/MediaToolbox-5OISPLH22B44Z16LQLJDX8U4P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/AVFoundation-AWEBQRHBWH95C84YDY6TJQ9OZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Photos-6HYMD1FSJA7P48XSJS8REWNI7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/Speech-D4OZKTY3XORY7SIKD4BXN86C3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/SwiftUI-BP8JQPJVZXJVM76LKD4MM6I8D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/StoreKit-7KBYWFAIKEGSP2NTFAH1MIO18.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules/PhotosUI-ETDWU940UUUZF5B9U26YMPF8T.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Quick_Translate (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftCompile normal arm64 (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    
+
+SwiftCompile normal arm64 Compiling\ QTRecord.swift,\ QTSettingsDetailScreens.swift,\ QTSettingsScreen.swift,\ QTSidebarView.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTRecord.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTSettingsDetailScreens.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTSettingsScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTSidebarView.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTRecord.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTRecord.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTSettingsDetailScreens.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTSettingsDetailScreens.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTSettingsScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTSettingsScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTSidebarView.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTSidebarView.swift
+
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTRecord.swift:95:19: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+ 93 |         } else if let value = try container.decodeIfPresent(UUID.self, forKey: .qtDelete) {
+ 94 |             self = .qtDelete(value)
+ 95 |         } else if try container.contains(.qtSetFavorite) {
+    |                   `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+ 96 |             let nested = try container.nestedContainer(keyedBy: FavoriteKeys.self, forKey: .qtSetFavorite)
+ 97 |             self = .qtSetFavorite(
+
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTRecord.swift:101:19: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+ 99 |                 try nested.decode(Bool.self, forKey: .value)
+100 |             )
+101 |         } else if try container.contains(.qtClearHistory) {
+    |                   `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+102 |             self = .qtClearHistory
+103 |         } else if try container.contains(.qtClearFavorites) {
+
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTRecord.swift:103:19: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+101 |         } else if try container.contains(.qtClearHistory) {
+102 |             self = .qtClearHistory
+103 |         } else if try container.contains(.qtClearFavorites) {
+    |                   `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+104 |             self = .qtClearFavorites
+105 |         } else {
+
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+SwiftCompile normal arm64 Compiling\ QTVoiceScreen.swift,\ QTWritingToolsScreen.swift,\ QuickTranslateApp.swift,\ GeneratedAssetSymbols.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTVoiceScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTWritingToolsScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/ApplicationRoot/QuickTranslateApp.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTVoiceScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTVoiceScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTWritingToolsScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTWritingToolsScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/ApplicationRoot/QuickTranslateApp.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QuickTranslateApp.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftCompile normal arm64 Compiling\ QTSnapshot.swift,\ QTSpeechRecognizer.swift,\ QTSpeechSynthesizer.swift,\ QTSubscriptionManager.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTSnapshot.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTSpeechRecognizer.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTSpeechSynthesizer.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTSubscriptionManager.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTSpeechRecognizer.swift:88:118: warning: 'allowBluetooth' was deprecated in iOS 8.0: renamed to 'AVAudioSession.CategoryOptions.allowBluetoothHFP' [#DeprecatedDeclaration]
+ 86 |         let qtSession = AVAudioSession.sharedInstance()
+ 87 |         do {
+ 88 |             try qtSession.setCategory(.playAndRecord, mode: .measurement, options: [.duckOthers, .defaultToSpeaker, .allowBluetooth])
+    |                                                                                                                      |- warning: 'allowBluetooth' was deprecated in iOS 8.0: renamed to 'AVAudioSession.CategoryOptions.allowBluetoothHFP' [#DeprecatedDeclaration]
+    |                                                                                                                      `- note: use 'AVAudioSession.CategoryOptions.allowBluetoothHFP' instead
+ 89 |             try qtSession.setActive(true, options: .notifyOthersOnDeactivation)
+ 90 |         } catch {
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTSnapshot.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTSnapshot.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTSpeechRecognizer.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTSpeechRecognizer.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTSpeechSynthesizer.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTSpeechSynthesizer.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTSubscriptionManager.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTSubscriptionManager.swift
+
+SwiftCompile normal arm64 Compiling\ QTOnboardingScreen.swift,\ QTPDFExporter.swift,\ QTPaywallScreen.swift,\ QTReadingModeScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTOnboardingScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTPDFExporter.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTPaywallScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTReadingModeScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTOnboardingScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTOnboardingScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTPDFExporter.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTPDFExporter.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTPaywallScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTPaywallScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTReadingModeScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTReadingModeScreen.swift
+
+SwiftCompile normal arm64 Compiling\ QTLanguage.swift,\ QTLanguagePickerScreen.swift,\ QTNavigator.swift,\ QTNetworkMonitor.swift,\ QTOfflineTranslator.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTLanguage.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTLanguagePickerScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTNavigator.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTNetworkMonitor.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTOfflineTranslator.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTOfflineTranslator.swift:165:37: warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+163 |                                     try await qtSessionRef.prepareTranslation()
+164 |                                     qtContinuation.resume()
+165 |                                     await qtOffline.qtMarkPackPrepared(qtKey)
+    |                                     `- warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+166 |                                 } catch {
+167 |                                     qtContinuation.resume(throwing: error)
+
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTOfflineTranslator.swift:168:37: warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+166 |                                 } catch {
+167 |                                     qtContinuation.resume(throwing: error)
+168 |                                     await qtOffline.qtMarkPackFailed(qtKey)
+    |                                     `- warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+169 |                                 }
+170 |                             }
+
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTOfflineTranslator.swift:172:25: warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+170 |                             }
+171 |                         }
+172 |                         await qtOffline.qtClearConfiguration()
+    |                         `- warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+173 |                     }
+174 |             } else {
+
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTLanguage.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTLanguage.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTLanguagePickerScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTLanguagePickerScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTNavigator.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTNavigator.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTNetworkMonitor.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTNetworkMonitor.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTOfflineTranslator.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTOfflineTranslator.swift
+
+SwiftCompile normal arm64 Compiling\ QTCameraResultScreen.swift,\ QTCameraScreen.swift,\ QTChatScreen.swift,\ QTColors.swift,\ QTComponents.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraResultScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTChatScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DesignSystem/QTColors.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DesignSystem/QTComponents.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraResultScreen.swift:135:10: error: 'presentationCornerRadius' is only available in iOS 16.4 or newer
+  4 | import UIKit
+  5 | 
+  6 | struct QTCameraResultScreen: View {
+    |        `- note: add '@available' attribute to enclosing struct
+  7 |     @EnvironmentObject private var qtTheme: QTThemeManager
+  8 |     @EnvironmentObject private var qtApp: QTAppContext
+    :
+ 20 |     @State private var qtHasSaved = false
+ 21 | 
+ 22 |     var body: some View {
+    |         `- note: add '@available' attribute to enclosing property
+ 23 |         ZStack {
+ 24 |             LinearGradient(
+    :
+133 |         .presentationDetents([.medium, .large])
+134 |         .presentationDragIndicator(.visible)
+135 |         .presentationCornerRadius(34)
+    |          |- error: 'presentationCornerRadius' is only available in iOS 16.4 or newer
+    |          `- note: add 'if #available' version check
+136 |         .task { qtTranslate() }
+137 |     }
+
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraScreen.swift:69:17: warning: capture of 'qtSession' with non-Sendable type 'AVCaptureSession' in a '@Sendable' closure [#SendableClosureCaptures]
+ 67 |         let qtSession = self.qtSession
+ 68 |         qtQueue.async {
+ 69 |             if !qtSession.isRunning { qtSession.startRunning() }
+    |                 `- warning: capture of 'qtSession' with non-Sendable type 'AVCaptureSession' in a '@Sendable' closure [#SendableClosureCaptures]
+ 70 |         }
+ 71 |     }
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSession.h:137:12: note: class 'AVCaptureSession' does not conform to the 'Sendable' protocol
+ 135 |  */
+ 136 | API_AVAILABLE(macos(10.7), ios(4.0), macCatalyst(14.0), tvos(17.0), visionos(1.0)) API_UNAVAILABLE(watchos)
+ 137 | @interface AVCaptureSession : NSObject
+     |            `- note: class 'AVCaptureSession' does not conform to the 'Sendable' protocol
+ 138 | {
+ 139 | @private
+
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraScreen.swift:5:1: warning: add '@preconcurrency' to treat 'Sendable'-related errors from module 'AVFoundation' as warnings [#AddPreconcurrencyImport]
+  3 | import SwiftUI
+  4 | import UIKit
+  5 | import AVFoundation
+    | `- warning: add '@preconcurrency' to treat 'Sendable'-related errors from module 'AVFoundation' as warnings [#AddPreconcurrencyImport]
+  6 | import PhotosUI
+  7 | 
+
+/Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraScreen.swift:78:16: warning: capture of 'qtSession' with non-Sendable type 'AVCaptureSession' in a '@Sendable' closure [#SendableClosureCaptures]
+ 76 |         let qtSession = self.qtSession
+ 77 |         qtQueue.async {
+ 78 |             if qtSession.isRunning { qtSession.stopRunning() }
+    |                `- warning: capture of 'qtSession' with non-Sendable type 'AVCaptureSession' in a '@Sendable' closure [#SendableClosureCaptures]
+ 79 |         }
+ 80 |     }
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSession.h:137:12: note: class 'AVCaptureSession' does not conform to the 'Sendable' protocol
+ 135 |  */
+ 136 | API_AVAILABLE(macos(10.7), ios(4.0), macCatalyst(14.0), tvos(17.0), visionos(1.0)) API_UNAVAILABLE(watchos)
+ 137 | @interface AVCaptureSession : NSObject
+     |            `- note: class 'AVCaptureSession' does not conform to the 'Sendable' protocol
+ 138 | {
+ 139 | @private
+
+[#AddPreconcurrencyImport]: <https://docs.swift.org/compiler/documentation/diagnostics/add-preconcurrency-import>
+[#SendableClosureCaptures]: <https://docs.swift.org/compiler/documentation/diagnostics/sendable-closure-captures>
+Failed frontend command:
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraResultScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTCameraResultScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTCameraScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTChatScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTChatScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DesignSystem/QTColors.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTColors.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DesignSystem/QTComponents.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTComponents.swift
+
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTAIClient.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTAIService.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTActivityWorkspace.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTAnalytics.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTAppConfig.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/ApplicationRoot/QTAppContext.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTAppIntents.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTAppSettings.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/ApplicationRoot/QTAssembly.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTBaiduImageClient.swift -primary-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraResultScreen.swift -primary-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraScreen.swift -primary-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTChatScreen.swift -primary-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DesignSystem/QTColors.swift -primary-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DesignSystem/QTComponents.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTConversationScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCropScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTCrypto.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Persistence/QTDiskEnvelope.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Commands/QTDomainEvent.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTEditRules.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DomainEvents/QTEventProjection.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTExpandedTranslationScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Projections/QTFeature.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTFeatureAPI.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Persistence/QTFileStorage.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTGrammarClient.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTHistoryScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTHomeScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTKeychain.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTLanguage.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTLanguagePickerScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTNavigator.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTNetworkMonitor.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTOfflineTranslator.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTOnboardingScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTPDFExporter.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTPaywallScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTReadingModeScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTRecord.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTSettingsDetailScreens.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTSettingsScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTSidebarView.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTSnapshot.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTSpeechRecognizer.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTSpeechSynthesizer.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTSubscriptionManager.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTTranslateScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTTranslateViewModel.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTTranslationClient.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTTranslationResultCard.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTVoiceScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTWritingToolsScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/ApplicationRoot/QuickTranslateApp.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/GeneratedAssetSymbols.swift -supplementary-output-file-map /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/supplementaryOutputs-3 -target arm64-apple-ios16.0-simulator -module-can-import-version DeveloperToolsSupport 24.0.24 24.0.24 -module-can-import-version SwiftUI 8.0.85.29 8.0.85 -module-can-import-version UIKit 9127.0.85.32 9127.0.85 -disable-cross-import-overlay-search -swift-module-cross-import AppIntents /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/AppIntents.framework/Modules/AppIntents.swiftcrossimport/HealthKit.swiftoverlay -swift-module-cross-import AppIntents /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/AppIntents.framework/Modules/AppIntents.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import AppIntents /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/AppIntents.framework/Modules/AppIntents.swiftcrossimport/UIKit.swiftoverlay -swift-module-cross-import AppIntents /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/AppIntents.framework/Modules/AppIntents.swiftcrossimport/HealthKit.swiftoverlay -swift-module-cross-import AppIntents /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/AppIntents.framework/Modules/AppIntents.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import AppIntents /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/AppIntents.framework/Modules/AppIntents.swiftcrossimport/UIKit.swiftoverlay -swift-module-cross-import PhotosUI /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/PhotosUI.framework/Modules/PhotosUI.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import PhotosUI /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/PhotosUI.framework/Modules/PhotosUI.swiftcrossimport/WidgetKit.swiftoverlay -swift-module-cross-import PhotosUI /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/PhotosUI.framework/Modules/PhotosUI.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import PhotosUI /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/PhotosUI.framework/Modules/PhotosUI.swiftcrossimport/WidgetKit.swiftoverlay -swift-module-cross-import RelevanceKit /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/RelevanceKit.framework/Modules/RelevanceKit.swiftcrossimport/MapKit.swiftoverlay -swift-module-cross-import RelevanceKit /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/RelevanceKit.framework/Modules/RelevanceKit.swiftcrossimport/MapKit.swiftoverlay -swift-module-cross-import StoreKit /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/StoreKit.framework/Modules/StoreKit.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import StoreKit /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/StoreKit.framework/Modules/StoreKit.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import Translation /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/Translation.framework/Modules/Translation.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import Translation /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/Translation.framework/Modules/Translation.swiftcrossimport/SwiftUI.swiftoverlay -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libAppIntentsMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#AppIntentsMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -I /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -module-cache-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -no-color-diagnostics -Xcc -fno-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=4 -swift-version 6 -Onone -D DEBUG -serialize-debugging-options -enable-experimental-feature DebugDescriptionMacro -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/bioc/rea-factory-workflow/projects/Quick_Translate -enable-anonymous-context-mangled-names -file-compilation-dir /Users/bioc/rea-factory-workflow/projects/Quick_Translate -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name Quick_Translate -const-gather-protocols-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-ios27.1-simulator -target-sdk-version 27.1 -target-sdk-name iphonesimulator27.1 -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/QTCameraResultScreen.o -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/QTCameraScreen.o -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/QTChatScreen.o -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/QTColors.o -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/QTComponents.o -debug-module-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.swiftmodule -index-unit-output-path /Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/QTCameraResultScreen.o -index-unit-output-path /Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/QTCameraScreen.o -index-unit-output-path /Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/QTChatScreen.o -index-unit-output-path /Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/QTColors.o -index-unit-output-path /Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/QTComponents.o -index-store-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Index.noindex/DataStore -index-system-modules
+SwiftCompile normal arm64 Compiling\ QTConversationScreen.swift,\ QTCropScreen.swift,\ QTCrypto.swift,\ QTDiskEnvelope.swift,\ QTDomainEvent.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTConversationScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCropScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTCrypto.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Persistence/QTDiskEnvelope.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Commands/QTDomainEvent.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTConversationScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTConversationScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCropScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTCropScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTCrypto.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTCrypto.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Persistence/QTDiskEnvelope.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTDiskEnvelope.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Commands/QTDomainEvent.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTDomainEvent.swift
+
+SwiftCompile normal arm64 Compiling\ QTAppContext.swift,\ QTAppIntents.swift,\ QTAppSettings.swift,\ QTAssembly.swift,\ QTBaiduImageClient.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/ApplicationRoot/QTAppContext.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTAppIntents.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTAppSettings.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/ApplicationRoot/QTAssembly.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTBaiduImageClient.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/ApplicationRoot/QTAppContext.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTAppContext.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTAppIntents.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTAppIntents.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTAppSettings.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTAppSettings.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/ApplicationRoot/QTAssembly.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTAssembly.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTBaiduImageClient.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTBaiduImageClient.swift
+
+SwiftCompile normal arm64 Compiling\ QTFileStorage.swift,\ QTGrammarClient.swift,\ QTHistoryScreen.swift,\ QTHomeScreen.swift,\ QTKeychain.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Persistence/QTFileStorage.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTGrammarClient.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTHistoryScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTHomeScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTKeychain.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Persistence/QTFileStorage.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTFileStorage.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTGrammarClient.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTGrammarClient.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTHistoryScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTHistoryScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTHomeScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTHomeScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTKeychain.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTKeychain.swift
+
+SwiftCompile normal arm64 Compiling\ QTEditRules.swift,\ QTEventProjection.swift,\ QTExpandedTranslationScreen.swift,\ QTFeature.swift,\ QTFeatureAPI.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTEditRules.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DomainEvents/QTEventProjection.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTExpandedTranslationScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Projections/QTFeature.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTFeatureAPI.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTEditRules.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTEditRules.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DomainEvents/QTEventProjection.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTEventProjection.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTExpandedTranslationScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTExpandedTranslationScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Projections/QTFeature.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTFeature.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTFeatureAPI.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTFeatureAPI.swift
+
+SwiftCompile normal arm64 Compiling\ QTAIClient.swift,\ QTAIService.swift,\ QTActivityWorkspace.swift,\ QTAnalytics.swift,\ QTAppConfig.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTAIClient.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTAIService.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTActivityWorkspace.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTAnalytics.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTAppConfig.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTAIClient.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTAIClient.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTAIService.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTAIService.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTActivityWorkspace.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTActivityWorkspace.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Services/QTAnalytics.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTAnalytics.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/BusinessModels/QTAppConfig.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTAppConfig.swift
+
+SwiftCompile normal arm64 Compiling\ QTTranslateScreen.swift,\ QTTranslateViewModel.swift,\ QTTranslationClient.swift,\ QTTranslationResultCard.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTTranslateScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTTranslateViewModel.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTTranslationClient.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTTranslationResultCard.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTTranslateScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTTranslateScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTTranslateViewModel.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTTranslateViewModel.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Networking/QTTranslationClient.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTTranslationClient.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTTranslationResultCard.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-SwiftPerFileCompile QTTranslationResultCard.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Quick_Translate (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftDriver\ Compilation\ Requirements Quick_Translate normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Quick_Translate -Onone @/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Quick_Translate-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/Quick_Translate -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling QTOnboardingScreen.swift, QTPDFExporter.swift, QTPaywallScreen.swift, QTReadingModeScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftDriverJobDiscovery normal arm64 Compiling QTVoiceScreen.swift, QTWritingToolsScreen.swift, QuickTranslateApp.swift, GeneratedAssetSymbols.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftDriverJobDiscovery normal arm64 Compiling QTLanguage.swift, QTLanguagePickerScreen.swift, QTNavigator.swift, QTNetworkMonitor.swift, QTOfflineTranslator.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftDriverJobDiscovery normal arm64 Compiling QTSnapshot.swift, QTSpeechRecognizer.swift, QTSpeechSynthesizer.swift, QTSubscriptionManager.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftDriverJobDiscovery normal arm64 Compiling QTEditRules.swift, QTEventProjection.swift, QTExpandedTranslationScreen.swift, QTFeature.swift, QTFeatureAPI.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftDriverJobDiscovery normal arm64 Compiling QTRecord.swift, QTSettingsDetailScreens.swift, QTSettingsScreen.swift, QTSidebarView.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftDriverJobDiscovery normal arm64 Compiling QTConversationScreen.swift, QTCropScreen.swift, QTCrypto.swift, QTDiskEnvelope.swift, QTDomainEvent.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftMergeGeneratedHeaders /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/Quick_Translate-Swift.h /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-Swift.h (in target 'Quick_Translate' from project 'Quick_Translate')
+    cd /Users/bioc/rea-factory-workflow/projects/Quick_Translate
+    builtin-swiftHeaderTool -arch arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/Objects-normal/arm64/Quick_Translate-Swift.h -o /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/Quick_Translate.build/Debug-iphonesimulator/Quick_Translate.build/DerivedSources/Quick_Translate-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling QTAIClient.swift, QTAIService.swift, QTActivityWorkspace.swift, QTAnalytics.swift, QTAppConfig.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+SwiftDriverJobDiscovery normal arm64 Compiling QTFileStorage.swift, QTGrammarClient.swift, QTHistoryScreen.swift, QTHomeScreen.swift, QTKeychain.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/Quick_Translate/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraResultScreen.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+	SwiftCompile normal arm64 Compiling\ QTCameraResultScreen.swift,\ QTCameraScreen.swift,\ QTChatScreen.swift,\ QTColors.swift,\ QTComponents.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraResultScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTCameraScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/Presentation/QTChatScreen.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DesignSystem/QTColors.swift /Users/bioc/rea-factory-workflow/projects/Quick_Translate/Sources/DesignSystem/QTComponents.swift (in target 'Quick_Translate' from project 'Quick_Translate')
+	Building project Quick_Translate with scheme Quick_Translate and configuration Debug
+(3 failures)

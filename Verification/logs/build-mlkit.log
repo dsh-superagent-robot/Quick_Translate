@@ -1,0 +1,20 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -workspace Quick_Translate.xcworkspace -scheme Quick_Translate -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,name=iPhone 16 Pro,OS=18.2" -derivedDataPath ./DerivedData build
+
+Build settings from command line:
+    SDKROOT = iphonesimulator27.1
+
+Resolve Package Graph
+
+Fetching from https://github.com/k2-fsa/sherpa-onnx
+
+Fetching from https://github.com/csukuangfj/onnxruntime-libs
+
+Creating working copy of package ‘sherpa-onnx’
+
+Checking out 1.13.7 of package ‘sherpa-onnx’
+
+Creating working copy of package ‘onnxruntime-libs’
+
+Checking out 1.28.1 of package ‘onnxruntime-libs’
+

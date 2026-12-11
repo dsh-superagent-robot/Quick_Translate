@@ -1,0 +1,4 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -workspace Quick_Translate.xcworkspace -scheme Quick_Translate -resolvePackageDependencies -derivedDataPath ./DerivedData
+
+Resolve Package Graph
