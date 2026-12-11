@@ -1,2 +1,0 @@
-POST /api/trans/sdk/picture from=auto to=zh paste=1
-{"error_code": "0", "error_msg": "success", "data": {"from": "en", "to": "zh", "sumSrc": "Hello, world! Good morning.", "sumDst": "你好，世界！早上好", "pasteImgLength": 19340}}
